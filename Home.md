@@ -1,1 +1,1 @@
-Welcome to the llama3-Chinese-chat wiki!
+欢迎体验和建设Llama3 中文仓库！
